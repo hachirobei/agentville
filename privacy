@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AgentVille: Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#111827}h1{color:#8B5CF6}a{color:#7C3AED}code{background:#F3F4F6;padding:1px 5px;border-radius:4px}footer{margin-top:40px;font-size:14px;color:#6B7280}</style></head>
+<body><h1>AgentVille: Privacy Policy</h1>
+<p><i>Last updated: 11 December 2026</i></p>
+<p>AgentVille is a private tool run by the MAD CODE creator on their own computer. It is not offered to the public.</p>
+<p><b>What data it uses.</b> When the creator connects TikTok, AgentVille receives from TikTok an access token, a refresh token and the account's open ID, with the permissions <code>user.info.basic</code> and <code>video.upload</code>. It uses them only to upload the creator's own approved videos to the creator's TikTok inbox.</p>
+<p><b>Where data is stored.</b> Tokens are stored only on the creator's own computer, in a local file that is never shared, sold or sent anywhere except back to TikTok when uploading. AgentVille has no servers, no analytics and no advertising.</p>
+<p><b>Other people's data.</b> AgentVille does not collect any data about viewers or other TikTok users.</p>
+<p><b>Deleting data.</b> Pressing Disconnect in AgentVille revokes the TikTok permission and deletes the stored tokens. The creator can also remove AgentVille in TikTok's settings (Security and permissions → Apps).</p>
+<p><b>Contact.</b> [your contact email]</p><footer><a href="./">AgentVille</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></footer></body></html>
